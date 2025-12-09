@@ -1,0 +1,24 @@
+Antes do tudo ---> BeforeAll
+
+Antes de cada teste --> Before
+
+1 Teste
+
+Blocos de passos
+Given
+When
+Then
+
+Depois de cada teste  --> After
+
+Antes de cada teste --> Before
+2 Teste
+
+Blocos de passos
+Given
+When
+Then 
+
+Normalmente eles estão associados a um teste
+
+Depois do tudo ---> AfterAll
